@@ -253,10 +253,27 @@ section { padding: 28px 0; }
   .case-study-nav__mobile { display: block; position: relative; }
 
   .case-study-nav__mobile summary {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    list-style: none;
     padding: 14px 0;
     font-weight: 700;
     cursor: pointer;
   }
+
+  .case-study-nav__mobile summary::-webkit-details-marker { display: none; }
+
+  .case-study-nav__mobile summary::before {
+    content: "";
+    width: .45em;
+    height: .45em;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+  }
+
+  .case-study-nav__mobile[open] summary::before { transform: rotate(45deg); }
 
   .case-study-nav__mobile > div {
     position: absolute;
