@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Volpe Air, a conceptual airline identity and responsive webpage by Otto Najera." />
+  <title>Volpe Air | Otto Najera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap" />
+  <link rel="stylesheet" href="styles/calderon-lawn-service.css?v=volpe-live-demo-button" />
+  <link rel="stylesheet" href="styles/typography.css?v=shared-footer-link" />
+  <link rel="icon" type="image/svg+xml" href="images/OttoNajera-mark.svg" />
+</head>
+<body id="top" class="case-study-page volpe-case-study">
+    <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Otto Najera Designs home">
+      <img class="site-brand-logo" src="images/OttoNajera-logo-reversed-green.svg" alt="" width="180" height="53" />
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+    >
+      <span></span><span></span><span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+      <a href="ux-ui.html">UX / UI</a>
+      <a href="graphic-design.html">GRAPHIC DESIGN</a>
+      <a href="about.html">ABOUT</a>
+      <a href="resume.html">RESUME</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <a class="project-back" href="ux-ui.html">← BACK TO UX / UI</a>
+        <div class="eyebrow">Brand Identity / Responsive Web Design / Front-End Development</div>
+        <h1>Volpe Air Landing Page</h1>
+        <figure class="hero-image">
+          <img
+            src="images/uxui/volpeair-hero.png"
+            alt="Volpe Air aircraft livery in orange and blue on a plane flying above mountains"
+            width="1920"
+            height="1080"
+            style="height: auto;"
+          />
+        </figure>
+        <p class="lead">
+          Bringing an airline identity into an interactive experience. I extended an academic branding project into a coded airline landing page, using HTML, CSS, JavaScript and jQuery to build layouts and interactions.
+        </p>
+        <div class="meta">
+          <div>
+            <span>Project</span>
+            <strong>Academic concept, fictional Italian airline</strong>
+          </div>
+          <div>
+            <span>Role</span>
+            <strong>Brand designer and front-end developer</strong>
+          </div>
+          <div>
+            <span>Medium</span>
+            <strong>Web and mobile</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="case-study-nav" aria-label="On this page">
+      <div class="wrap case-study-nav__desktop">
+        <span>On this page</span>
+        <a href="#challenge">Challenge</a>
+        <a href="#interface">Interface</a>
+        <a href="#visuals">Visuals</a>
+        <a href="#development">Development</a>
+        <a href="#results">Results</a>
+      </div>
+      <details class="wrap case-study-nav__mobile">
+        <summary>On this page</summary>
+        <div>
+          <a href="#challenge">Challenge</a>
+          <a href="#interface">Interface</a>
+          <a href="#visuals">Visuals</a>
+          <a href="#development">Development</a>
+          <a href="#results">Results</a>
+        </div>
+      </details>
+    </nav>
+
+    <section id="challenge">
+      <div class="wrap">
+        <div class="eyebrow">01 / The challenge</div>
+        <h2>Move beyond the static composition.</h2>
+        <p class="section-intro">
+          Volpe Air began as a visual identity for a fictional Italian airline. I revisited the project to explore how the brand could support navigation, travel forms, and promotional content on a single page that adapts to different screens.
+        </p>
+        <p class="section-intro">
+          I wanted people to interact with Volpe Air from the start. In the magazine ad, turning a transparent page made the plane appear to fly from Capri to Venice. When I revisited the project for the web, I saw an opportunity to build on that idea through interactions that helped travelers switch between tasks and adjust their trip details.
+        </p>
+        <figure class="figure">
+          <img
+            src="images/uxui/volpeair-magazine.png"
+            alt="Open Volpe Air magazine ad with Capri on the left, Venice on the right, and a plane printed on a transparent page"
+            width="1920"
+            height="1080"
+            loading="lazy"
+          />
+          <figcaption class="caption">Volpe Air magazine spread with a transparent page that carries the plane from Capri to Venice as it turns.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="interface">
+      <div class="wrap">
+        <div class="eyebrow">02 / The Interface</div>
+        <h2>Put travel tasks at the center of the page.</h2>
+        <p class="section-intro">
+          I grouped booking, check-in, and flight status in one panel near the top of the page. The booking form moves from origin and destination to dates and passenger count. Destination cards, a loyalty promotion, and a newsletter signup sit below the travel tools.
+        </p>
+        <figure class="figure" style="margin-top: 0;">
+          <img
+            src="images/uxui/volpeair-mockup.png"
+            alt="Volpe Air landing page with a travel tools panel above destination cards, a loyalty promotion, and a newsletter signup"
+            width="1080"
+            height="1080"
+            loading="lazy"
+            style="aspect-ratio: 100 / 91; object-fit: cover; object-position: center 67%;"
+          />
+          <figcaption class="caption" style="margin-top: 4px;">I designed this landing page mockup in Photoshop before building the responsive page in code.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="visuals">
+      <div class="wrap">
+        <div class="eyebrow">03 / The visuals</div>
+        <h2>Carry the identity through the interface.</h2>
+        <div class="split identity-layout">
+          <figure class="figure" style="align-self: center;">
+            <img
+              src="images/uxui/volpeair-brand.png"
+              alt="Volpe Air identity board showing the fox logo, orange and sky-blue swatches, and Azo Sans type samples"
+              width="1920"
+              height="1080"
+              loading="lazy"
+            />
+          </figure>
+          <div style="align-self: center;">
+            <p class="section-intro">
+              I designed the fox’s tail to transition into flowing lines that suggest gusts of air. I chose orange to represent the natural coloring of many foxes and light blue for the sky. I carried both colors into the travel panel and other controls, while aircraft and destination photography establish the setting.
+            </p>
+          </div>
+        </div>
+        <h3 style="margin-top: 32px;">Naming and logo exploration</h3>
+        <div class="columns identity-layout">
+          <figure class="figure">
+            <img
+              src="images/uxui/volpeair-brainstorm.png"
+              alt="Notebook page mapping possible names around a rooster, an owl, a fox, and ideas about air"
+              width="1254"
+              height="1254"
+              loading="lazy"
+            />
+            <figcaption class="caption">Early naming notes explored animal imagery and associations with air, including <em>volpe</em>, the Italian word for fox.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img
+              src="images/uxui/volpeair-sketches.png"
+              alt="Pencil sketches of foxes, clouds, mountains, flowing tails, and an early Volpe wordmark"
+              width="1254"
+              height="1254"
+              loading="lazy"
+            />
+            <figcaption class="caption">Logo sketches explored how a fox’s tail could transition into gusts of air.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="development">
+      <div class="wrap">
+        <div class="eyebrow">04 / The development</div>
+        <h2>Connect design decisions to working behavior.</h2>
+        <p class="section-intro">
+          HTML structures the landing page, CSS adapts the layout to screen width, and JavaScript and jQuery connect controls to changes in the interface.
+        </p>
+        <figure class="figure" style="margin-block: 0 24px;">
+          <img
+            src="images/uxui/volpeair-tabs.png"
+            alt="Three Volpe Air travel panel states showing the Book a Flight, Check-in, and Flight Status forms"
+            width="1920"
+            height="1080"
+            loading="lazy"
+            style="aspect-ratio: 1920 / 616; object-fit: cover; object-position: center 56%;"
+          />
+          <figcaption class="caption" style="margin-top: 4px;">Selecting Book a Flight, Check-in, or Flight Status reveals the form for that task within the same panel.</figcaption>
+        </figure>
+        <p class="section-intro">
+          A one-way traveler has no return date. Selecting one way disables the return field and dims it to show that it’s unavailable. Switching back to round trip re-enables it. Keeping the field in place preserves the form layout as the traveler changes their selection.
+        </p>
+        <figure class="figure" style="margin-block: 0 24px;">
+          <img
+            src="images/uxui/volpeair-trip.png"
+            alt="Round-trip booking on the left with an active return date field, and one-way booking on the right with the return date field dimmed"
+            width="1920"
+            height="1080"
+            loading="lazy"
+            style="aspect-ratio: 1920 / 616; object-fit: cover; object-position: center 56%;"
+          />
+          <figcaption class="caption" style="margin-top: 4px;">Round-trip booking (left) shows an active return-date field. One-way booking (right) shows the same field dimmed and disabled.</figcaption>
+        </figure>
+        <p class="section-intro">
+          I used CSS media queries to collapse the desktop navigation on smaller screens, stack the destination cards, and rearrange the newsletter and footer. The menu button uses JavaScript to toggle a class on the navigation. CSS then controls whether the links are visible.
+        </p>
+        <figure class="figure" style="margin-top: 0;">
+          <img
+            src="images/uxui/volpeair-landing.png"
+            alt="Volpe Air on a laptop and phone, with destination cards in a row on desktop and stacked on mobile"
+            width="1920"
+            height="1080"
+            loading="lazy"
+          />
+          <figcaption class="caption" style="margin-top: 4px;">On mobile, a compact menu replaces the desktop navigation and destination cards stack beneath the booking form.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="results">
+      <div class="wrap">
+        <div class="eyebrow">05 / The Results</div>
+        <h2>From brand concept to browser.</h2>
+        <p class="section-intro">
+          I published a landing page that demonstrates responsive layouts and travel form interactions. The forms simulate airline tasks. Building them gave me practice translating page hierarchy and interface states into code.
+        </p>
+        <div>
+          <a
+            class="prototype-link"
+            href="https://ottodesigns.github.io/"
+            target="_blank"
+            rel="noopener"
+          >View live demo <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="mini-callout mini-callout--full-width mini-callout--card">
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <svg
+              width="40"
+              height="40"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              aria-hidden="true"
+              style="display: block; flex-shrink: 0; color: var(--green);"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7.5v5" />
+              <circle cx="12" cy="16" r=".9" fill="currentColor" stroke="none" />
+            </svg>
+            <h3 style="margin: 0;">What I’d refine next</h3>
+          </div>
+          <p class="results-card-copy">
+            My next refinements would improve form sizing on narrow screens and make feedback clearer as travelers use the controls. To improve accessibility, I’d refine keyboard navigation and check color contrast across text, buttons, and form fields.
+          </p>
+        </div>
+      </div>
+    </section>
+    <nav class="project-pagination" aria-label="Case study projects">
+      <div class="wrap project-pagination__inner">
+        <a class="project-pagination__link project-pagination__link--prev" href="therapistnearme.html" rel="prev">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg>
+          <span><span class="project-pagination__label">Previous project</span><strong>Therapist Near Me</strong></span>
+        </a>
+        <a class="project-pagination__link project-pagination__link--next" href="enrollment-guide.html" rel="next">
+          <span><span class="project-pagination__label">Next project</span><strong>NOVA Enrollment Guide</strong></span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="portfolio-credit">
+    <p>© <a href="index.html">Otto Nájera</a> | UX/UI and Graphic Design Portfolio</p>
+  </footer>
+
+  <a class="portfolio-back-to-top" href="#top" aria-label="Back to top">
+    <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M5 15 12 8 19 15" />
+    </svg>
+    <span class="portfolio-back-to-top__fill" aria-hidden="true">
+      <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 15 12 8 19 15" />
+      </svg>
+    </span>
+  </a>
+
+  <script src="js/script.js?v=case-study-section-nav"></script>
+</body>
+</html>

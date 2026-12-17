@@ -1,0 +1,394 @@
+/* Shared text roles for the landing page, portfolio, and case studies. */
+
+:root {
+  --font-site: "Lato", sans-serif;
+  --text-primary: #101318;
+  --text-secondary: #59616c;
+  --text-inverse: #ffffff;
+  --text-inverse-secondary: #dce2eb;
+  --type-title: clamp(2.4rem, 4.5vw, 4.8rem);
+  --type-section: clamp(1.8rem, 3vw, 3rem);
+  --type-card: clamp(1.35rem, 2vw, 1.75rem);
+  --type-body: 1rem;
+  --type-lead: clamp(1.0625rem, 1.25vw, 1.25rem);
+  --type-small: .875rem;
+  --type-label: .75rem;
+  --portfolio-back-top: clamp(3rem, 4vw, 4rem);
+  --portfolio-back-gap: clamp(2rem, 3vw, 2.5rem);
+}
+
+@media screen {
+  body {
+    font-family: var(--font-site);
+    font-size: var(--type-body);
+    line-height: 1.6;
+  }
+
+  .portfolio-index-page,
+  .case-study-page {
+    color: var(--text-primary);
+  }
+
+  .case-study-page {
+    --ink: var(--text-primary);
+    --muted: var(--text-secondary);
+  }
+
+  .case-study-page .hero {
+    background: var(--green-tint, #fff);
+    padding-top: var(--portfolio-back-top);
+  }
+
+  .case-study-page .wrap {
+    width: min(1320px, calc(100% - 8vw));
+  }
+
+  .case-study-page p,
+  .case-study-page li {
+    color: var(--text-secondary);
+  }
+
+  .case-study-page h1,
+  .case-study-page h2,
+  .case-study-page h3 {
+    color: var(--text-primary);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-site);
+    font-weight: 700;
+  }
+
+  .portfolio-panel h1,
+  .portfolio-panel h2,
+  .portfolio-intro h1,
+  .hero h1 {
+    font-size: var(--type-title);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -.035em;
+  }
+
+  h2,
+  .portfolio-switch h2 {
+    font-size: var(--type-section);
+    line-height: 1.15;
+    letter-spacing: -.025em;
+  }
+
+  h3,
+  .motion-process__content h4,
+  .step h3,
+  .project-card h2 {
+    font-size: var(--type-card);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -.015em;
+  }
+
+  p,
+  .step p,
+  .project-card__info p {
+    font-size: var(--type-body);
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  .description,
+  .portfolio-intro__lower p,
+  .section-intro {
+    font-size: var(--type-lead);
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  .hero .lead {
+    font-size: clamp(1.1875rem, 1.45vw, 1.4375rem);
+    font-weight: 700;
+    line-height: 1.6;
+  }
+
+  .portfolio-intro__lower p,
+  .project-card__info p,
+  .hero .lead,
+  .section-intro,
+  .footnote,
+  .caption,
+  .muted {
+    color: var(--text-secondary);
+  }
+
+  .description { color: var(--text-inverse-secondary); }
+
+  .caption,
+  .footnote,
+  .chip,
+  .result span,
+  .meta strong,
+  .case-footer p,
+  .footer p,
+  .footer-description {
+    font-size: var(--type-small);
+    line-height: 1.5;
+  }
+
+  .eyebrow,
+  .portfolio-kicker,
+  .portfolio-count,
+  .project-card__number,
+  .project-card__type,
+  .project-card__view,
+  .portfolio-back,
+  .project-back,
+  .meta span,
+  .tag,
+  .label,
+  .card .num,
+  .decision .mark,
+  .step small,
+  .cta,
+  .portfolio-switch a,
+  .subhead {
+    font-size: var(--type-label);
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: .12em;
+  }
+
+  .portfolio-count,
+  .project-card__type,
+  .portfolio-back,
+  .meta span,
+  .label {
+    color: var(--text-secondary);
+  }
+
+  .portfolio-back,
+  .project-back {
+    display: inline-block;
+    margin-bottom: var(--portfolio-back-gap);
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .question {
+    font-size: var(--type-card);
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .dark,
+  .footer,
+  .portfolio-switch {
+    color: var(--text-inverse);
+  }
+
+  .dark p,
+  .dark .footnote,
+  .footer,
+  .result span {
+    color: var(--text-inverse-secondary);
+  }
+
+  .case-study-page .dark h2,
+  .case-study-page .dark h3 {
+    color: var(--text-inverse);
+  }
+
+  .case-study-page .dark p,
+  .case-study-page .dark li,
+  .case-study-page .footer p {
+    color: var(--text-inverse-secondary);
+  }
+
+  .case-study-page .insight b {
+    font-size: var(--type-card);
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .case-study-page .result strong {
+    font-size: var(--type-section);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -.025em;
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 2rem 4vw;
+    background: #020914;
+    color: #fff;
+    line-height: 1.4;
+  }
+
+  .home-page .site-header {
+    position: fixed;
+    inset: 0 0 auto;
+  }
+
+  .site-header .site-brand-logo {
+    display: block;
+    width: 180px;
+    height: auto;
+  }
+
+  .site-header .nav {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .site-header .nav a {
+    color: inherit;
+    font-size: var(--type-label);
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: .15em;
+    text-decoration: none;
+  }
+
+  .site-header .nav a[aria-current="page"] { color: #a19645; }
+
+  .site-header .nav a:is(:hover, :focus-visible) {
+    text-decoration: underline #a19645 2px;
+    text-underline-offset: .3em;
+  }
+
+  .site-header :is(a, button):focus-visible {
+    outline: 2px solid #a19645;
+    outline-offset: 4px;
+  }
+
+  .site-header .menu-toggle { display: none; }
+}
+
+@media screen and (max-width: 1000px) {
+  .site-header {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.4rem 1.25rem;
+  }
+
+  .site-header .site-brand-logo { width: min(9rem, 42vw); }
+
+  .site-header .menu-toggle {
+    display: grid;
+    gap: 5px;
+    padding: .6rem;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  .site-header .menu-toggle span:not(.sr-only) {
+    display: block;
+    width: 1.45rem;
+    height: 1px;
+    background: currentColor;
+  }
+
+  .site-header .nav {
+    display: none;
+    width: 100%;
+    max-height: calc(100dvh - 8rem);
+    overflow-y: auto;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem 0;
+  }
+
+  .site-header .nav.is-open { display: flex; }
+  .site-header .nav a { font-size: 1rem; }
+}
+
+@media screen and (width > 1000px) {
+  .home-page .site-header .home-portfolio-link { display: none; }
+}
+
+@media screen and (max-width: 600px) {
+  :root {
+    --portfolio-back-top: 4.5rem;
+    --portfolio-back-gap: 2rem;
+  }
+
+  .case-study-page .wrap {
+    width: min(1320px, calc(100% - 2rem));
+  }
+
+}
+
+.portfolio-credit {
+  padding: 2rem 1rem;
+  background: #000;
+  text-align: center;
+}
+
+.portfolio-credit p {
+  margin: 0 auto;
+  color: #fff;
+}
+
+.portfolio-credit a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.portfolio-credit a:is(:hover, :focus-visible) { text-decoration: underline; }
+
+.portfolio-back-to-top {
+  --back-to-top-icon-size: clamp(4.25rem, 6.25vw, 5.625rem);
+  position: fixed;
+  right: max(clamp(1.5rem, 3vw, 2.5rem), env(safe-area-inset-right, 0px));
+  bottom: max(clamp(1.5rem, 3vw, 2.5rem), env(safe-area-inset-bottom, 0px));
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  padding: calc(.25rem * 2 / 3);
+  border-radius: 50%;
+  background: #e7e9ed;
+  color: #454b54;
+}
+
+.portfolio-back-to-top svg {
+  display: block;
+  width: calc(var(--back-to-top-icon-size) * 2 / 3);
+  height: calc(var(--back-to-top-icon-size) * 2 / 3);
+}
+
+.portfolio-back-to-top__fill {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: inherit;
+  background: var(--green, var(--portfolio-olive, #a19645));
+  color: #fff;
+  clip-path: inset(100% 0 0);
+  transition: clip-path 300ms linear;
+}
+
+.portfolio-back-to-top:is(:hover, :focus-visible) .portfolio-back-to-top__fill {
+  clip-path: inset(0);
+}
+
+@media (max-width: 600px) {
+  body:has(.portfolio-back-to-top) .portfolio-credit { padding-bottom: 4rem; }
+  .portfolio-back-to-top { --back-to-top-icon-size: clamp(2.55rem, 11vw, 3rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.case-study-page) { scroll-behavior: auto; }
+  .portfolio-back-to-top__fill { transition: none; }
+}
+
+@media print {
+  .portfolio-back-to-top { display: none; }
+}

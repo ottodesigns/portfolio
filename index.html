@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Otto Najera — UX/UI and Graphic Design Portfolio" />
+  <title>Otto Najera | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/styles.css?v=landing-panel-button-fill" />
+  <link rel="stylesheet" href="styles/typography.css?v=landing-footer-spacing" />
+  <link rel="icon" type="image/svg+xml" href="images/OttoNajera-mark.svg" />
+</head>
+<body id="top" class="home-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Otto Najera Designs home" aria-current="page">
+      <img class="site-brand-logo" src="images/OttoNajera-logo-reversed-green.svg" alt="" width="180" height="53" />
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+    >
+      <span></span><span></span><span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+      <a class="home-portfolio-link" href="ux-ui.html">UX / UI</a>
+      <a class="home-portfolio-link" href="graphic-design.html">GRAPHIC DESIGN</a>
+      <a href="about.html">ABOUT</a>
+      <a href="resume.html">RESUME</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+  </header>
+
+  <main class="hero" aria-label="Otto Najera portfolio landing page">
+    <video
+      class="hero__video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      aria-hidden="true"
+    >
+      <source src="video/landing-video.mp4" type="video/mp4" />
+    </video>
+
+    <div class="hero__scrim" aria-hidden="true"></div>
+
+    <section class="portfolio-choices" aria-label="Choose a portfolio">
+      <a class="portfolio-panel portfolio-panel--ux" href="ux-ui.html">
+        <div class="portfolio-panel__inner">
+          <p class="eyebrow">DIGITAL EXPERIENCES</p>
+          <h1>UX / UI<br />PORTFOLIO</h1>
+          <p class="description">Designing intuitive digital experiences that make an impact.</p>
+          <span class="cta">
+            <span class="portfolio-switch__label">VIEW UX / UI PORTFOLIO <span aria-hidden="true">→</span></span>
+            <span class="portfolio-switch__label portfolio-switch__label--filled" aria-hidden="true">VIEW UX / UI PORTFOLIO <span>→</span></span>
+          </span>
+        </div>
+      </a>
+
+      <div class="center-divider" aria-hidden="true"></div>
+
+      <a class="portfolio-panel portfolio-panel--graphic" href="graphic-design.html">
+        <div class="portfolio-panel__inner">
+          <p class="eyebrow">VISUAL COMMUNICATION</p>
+          <h2>GRAPHIC DESIGN<br />PORTFOLIO</h2>
+          <p class="description">Creating bold visuals and brand identities that tell powerful stories.</p>
+          <span class="cta">
+            <span class="portfolio-switch__label">VIEW GRAPHIC DESIGN PORTFOLIO <span aria-hidden="true">→</span></span>
+            <span class="portfolio-switch__label portfolio-switch__label--filled" aria-hidden="true">VIEW GRAPHIC DESIGN PORTFOLIO <span>→</span></span>
+          </span>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="portfolio-credit">
+    <p>© <a href="index.html">Otto Nájera</a> | UX/UI and Graphic Design Portfolio</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

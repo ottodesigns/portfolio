@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Page metadata -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Therapist Near Me is a UX/UI case study about designing a guided mobile therapist search."
+    />
+    <title>Therapist Near Me | Otto Najera</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/calderon-lawn-service.css?v=case-study-project-links" />
+    <link rel="stylesheet" href="styles/typography.css?v=shared-footer-link" />
+  <link rel="icon" type="image/svg+xml" href="images/OttoNajera-mark.svg" />
+</head>
+
+  <body id="top" class="case-study-page therapist-case-study">
+    <!-- Site header -->
+    <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Otto Najera Designs home">
+      <img class="site-brand-logo" src="images/OttoNajera-logo-reversed-green.svg" alt="" width="180" height="53" />
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+    >
+      <span></span><span></span><span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+      <a href="ux-ui.html">UX / UI</a>
+      <a href="graphic-design.html">GRAPHIC DESIGN</a>
+      <a href="about.html">ABOUT</a>
+      <a href="resume.html">RESUME</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+  </header>
+
+    <main>
+      <div class="hero">
+        <div class="wrap">
+          <a class="project-back" href="ux-ui.html">← BACK TO UX / UI</a>
+          <div class="eyebrow">Mobile App / UX & UI / Branding</div>
+          <h1>Therapist Near Me</h1>
+
+          <figure class="hero-image">
+            <img
+              src="images/uxui/therapist-hero.png"
+              alt="Therapist Near Me mobile app concept"
+            />
+          </figure>
+
+          <p class="lead">
+            A mobile app concept built around a more focused search, clearer availability, and an easier way to compare therapists.
+          </p>
+
+          <div class="meta">
+            <div>
+              <span>Project</span>
+              <strong>Educational Therapy App Concept</strong>
+            </div>
+            <div>
+              <span>Role</span>
+              <strong>UX researcher / Lead UI designer / Brand designer / Prototype</strong>
+            </div>
+            <div>
+              <span>Medium</span>
+              <strong>Mobile App</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="case-study-nav" aria-label="On this page">
+        <div class="wrap case-study-nav__desktop">
+          <span>On this page</span>
+          <a href="#challenge">Challenge</a>
+          <a href="#ux-research">Research</a>
+          <a href="#ui-design">Design</a>
+          <a href="#testing-and-refinement">Testing</a>
+          <a href="#results">Results</a>
+        </div>
+        <details class="wrap case-study-nav__mobile">
+          <summary>On this page</summary>
+          <div>
+            <a href="#challenge">Challenge</a>
+            <a href="#ux-research">Research</a>
+            <a href="#ui-design">Design</a>
+            <a href="#testing-and-refinement">Testing</a>
+            <a href="#results">Results</a>
+          </div>
+        </details>
+      </nav>
+
+      <section id="challenge">
+        <div class="wrap">
+          <div class="eyebrow">01 / The Challenge</div>
+          <h2>Finding availability was only half the problem.</h2>
+          <div class="split identity-layout">
+            <div>
+              <p class="section-intro">
+                During the COVID-19 pandemic, our team explored the difficulty of finding a therapist. Research revealed two recurring obstacles: finding someone accepting new clients and finding someone who matched the individual’s needs.
+              </p>
+              <p class="section-intro">
+                The opportunity was to bring preferences and availability into the same search, giving people a more relevant starting point. The design focused on narrowing options and making the next step clear.
+              </p>
+            </div>
+            <figure class="figure">
+              <iframe
+                width="1080"
+                height="720"
+                src="https://www.youtube.com/embed/6lykzN4xwhQ"
+                title="Therapist Near Me app walkthrough"
+                style="display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; border: 0;"
+                loading="lazy"
+                allowfullscreen
+              ></iframe>
+              <figcaption class="caption">Therapist Near Me app walkthrough.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section id="ux-research">
+        <div class="wrap">
+          <div class="eyebrow">02 / UX Research</div>
+          <h2>Turn the search barriers into design priorities.</h2>
+          <p class="section-intro">
+            Our team interviewed 16 people who had searched for therapy or were actively looking. Each conversation lasted 30–45 minutes and explored goals, frustrations, and expectations.
+          </p>
+
+          <div class="motion-process motion-process--three-columns">
+            <article class="motion-process__card">
+              <div class="motion-process__content">
+                <div class="eyebrow">Availability</div> 
+                  <h3>Make provider status visible.</h3>
+                  <p>Difficulty finding an available therapist informed the decision to show whether providers accept new clients within the results.</p>
+              </div>
+            </article>
+            <article class="motion-process__card">
+              <div class="motion-process__content">
+                <div class="eyebrow">Personal fit</div> 
+                <h3>Narrow the search in steps.</h3>
+                <p>The need for a relevant match informed a questionnaire covering location, service, date, insurance, and filters.</p>
+              </div>
+            </article>
+            <article class="motion-process__card">
+              <div class="motion-process__content">
+                <div class="eyebrow">Design response</div> 
+                <h3>Offer two ways to browse.</h3>
+                <p>Map and list views support location-based exploration and a closer look at provider details.</p>
+              </div>
+            </article>
+          </div>
+
+          <h3>Turning research into a clear path.</h3>
+          <p class="section-intro">
+            Our team developed two personas, Kim and Alfonso, to represent different goals and frustrations uncovered in the interviews. After the collaborative research phase, I used these personas to map user flows and explore how people would move through the search. A prioritization matrix helped me weigh potential features against the needs we identified, while the sitemap organized the app’s screens and navigation.
+          </p>
+          <p class="section-intro">
+            I also conducted card sorting with eight participants in Optimal Workshop to explore navigation labels and groupings.
+          </p>
+
+          <details class="research-artifacts">
+            <summary>
+              <span class="research-artifacts__show">View research artifacts</span>
+              <span class="research-artifacts__hide">Hide research artifacts</span>
+            </summary>
+            <p class="caption">Select an image to enlarge it.</p>
+            <div class="columns creative-approach-images">
+              <figure class="figure">
+                <a class="expandable-image" href="images/uxui/therapist-personas.png" aria-label="Enlarge personas">
+                  <img src="images/uxui/therapist-personas.png" alt="User personas for the therapist search app" width="1920" height="1080" loading="lazy" />
+                </a>
+                <figcaption class="caption">Personas</figcaption>
+              </figure>
+              <figure class="figure">
+                <a class="expandable-image" href="images/uxui/therapist-userflows.png" aria-label="Enlarge user flows">
+                  <img src="images/uxui/therapist-userflows.png" alt="Diagrams of the paths users take through the app" width="1920" height="1080" loading="lazy" />
+                </a>
+                <figcaption class="caption">User flows</figcaption>
+              </figure>
+              <figure class="figure">
+                <a class="expandable-image" href="images/uxui/therapist-matrix.png" aria-label="Enlarge prioritization matrix">
+                  <img src="images/uxui/therapist-matrix.png" alt="Matrix used to prioritize features for the app" width="1080" height="1080" loading="lazy" />
+                </a>
+                <figcaption class="caption">Prioritization matrix</figcaption>
+              </figure>
+              <figure class="figure">
+                <a class="expandable-image" href="images/uxui/therapist-sitemap.png" aria-label="Enlarge sitemap">
+                  <img src="images/uxui/therapist-sitemap.png" alt="Sitemap showing how the app screens are organized" width="1920" height="1080" loading="lazy" />
+                </a>
+                <figcaption class="caption">Sitemap</figcaption>
+              </figure>
+            </div>
+            <button class="research-artifacts__close" type="button" aria-label="Close research artifacts">×</button>
+          </details>
+
+          <dialog class="artifact-viewer" aria-labelledby="artifact-viewer-title">
+            <form method="dialog">
+              <div class="artifact-viewer__header">
+                <h3 id="artifact-viewer-title"></h3>
+                <button type="submit" aria-label="Close image viewer" autofocus>×</button>
+              </div>
+              <button class="artifact-viewer__image" type="submit" aria-label="Close enlarged image">
+                <img alt="" />
+              </button>
+            </form>
+          </dialog>
+        </div>
+      </section>
+
+      <section id="ui-design">
+        <div class="wrap">
+          <div class="eyebrow">03 / UI Design</div>
+          <h2>A guided search, with two ways to explore.</h2>
+          <p class="section-intro">
+            I translated the research into sketches, wireframes, and an interactive prototype, then developed a visual identity to make the experience feel caring, approachable, and modern.
+          </p>
+
+          <div class="motion-process motion-process--three-columns motion-process--wide-images">
+            <article class="motion-process__card">
+              <a class="expandable-image" href="images/uxui/therapist-sketches.png" data-image-title="Sketches" aria-label="Enlarge sketches">
+                <img src="images/uxui/therapist-sketches.png" alt="Early sketches for Therapist Near Me" width="1920" height="1080" loading="lazy" />
+              </a>
+              <div class="motion-process__content">
+                <div class="eyebrow">Sketch concepts</div>
+                <h3>Explore early layouts.</h3>
+                <p>I sketched different ways to organize the search experience alongside the card-sorting exercise. This let me explore screen layouts and revise early ideas before building the interface digitally.</p>
+              </div>
+            </article>
+            <article class="motion-process__card">
+              <a class="expandable-image" href="images/uxui/therapist-lowfidelity.png" data-image-title="Low-fidelity wireframes" aria-label="Enlarge low-fidelity wireframes">
+                <img src="images/uxui/therapist-lowfidelity.png" alt="Low-fidelity wireframes for Therapist Near Me" width="1920" height="1080" loading="lazy" />
+              </a>
+              <div class="motion-process__content">
+                <div class="eyebrow">Low fidelity wireframes</div>
+                <h3>Give the journey a structure.</h3>
+                <p>Using the sitemap as a foundation, I developed wireframes focused on navigation, content hierarchy, and a clear next step. Keeping the screens simple helped me concentrate on how the search would work.</p>
+              </div>
+            </article>
+            <article class="motion-process__card">
+              <a class="expandable-image" href="images/uxui/therapist-highfidelity.png" data-image-title="High-fidelity designs" aria-label="Enlarge high-fidelity designs">
+                <img src="images/uxui/therapist-highfidelity.png" alt="High-fidelity mobile screens for Therapist Near Me" width="1920" height="1080" loading="lazy" />
+              </a>
+              <div class="motion-process__content">
+                <div class="eyebrow">High fidelity prototype</div>
+                <h3>Put the flow to test.</h3>
+                <p>I connected the low-fidelity screens into a prototype for usability testing. Observing participants revealed friction with the map marker and view switch—findings that informed the high-fidelity design.</p>
+              </div>
+            </article>
+          </div>
+          <h2>A welcoming identity, rooted in care and location.</h2>
+
+          <div class="split identity-layout">
+            <figure class="figure">
+              <img src="images/uxui/therapist-logo.png" alt="Therapist Near Me wordmark and app icon with a heart and blue-to-green gradient" width="1080" height="1080" loading="lazy" />
+            </figure>
+
+            <div>
+              <h3>A mark that explains the purpose.</h3>
+              <p class="section-intro">
+                I chose “Therapist Near Me” to communicate the app’s purpose directly and echo the familiar language people use when looking for a local service.
+              </p>
+              <p class="section-intro">
+                The logo brings together two hearts: one representing the therapist and a smaller one representing the person seeking support. Together, they form a location-marker shape, connecting the idea of care with finding someone nearby.
+              </p>
+            </div>
+          </div>
+
+          <div class="split identity-layout">
+            <figure class="figure">
+              <img src="images/uxui/therapist-typecolor.png" alt="Open Sans type specimen and the Therapist Near Me color palette" width="1080" height="1080" loading="lazy" />
+            </figure>
+
+            <div>
+              <h3>Typography with a clear hierarchy.</h3>
+              <p class="section-intro">
+                I selected Open Sans for its modern character and range of weights. Those weights helped distinguish headings, supporting information, and actions while keeping the interface visually consistent.
+              </p>
+              <h3>Color with an intentional tone.</h3>
+              <p class="section-intro">
+                I chose blue to express the calm and trust I wanted the experience to convey, paired with green to suggest growth and harmony. Together, they supported the caring, welcoming character of the brand.
+              </p>
+            </div>
+          </div>
+          <div class="prototype-walkthrough">
+            <h2>Bring the journey and identity together.</h2>
+            <p class="section-intro">
+              The finished Figma prototype combines the search structure,
+              visual identity, and navigation refinements. These original
+              screens show how that work came together.
+            </p>
+
+            <div class="split identity-layout">
+              <div>
+                <div class="eyebrow">Guided search</div>
+                <h3>One decision at a time.</h3>
+                <p class="section-intro">
+                  I organized the search into five steps. The location screen
+                  asks for an address or ZIP code, while the progress indicator
+                  keeps the remaining criteria visible.
+                </p>
+              </div>
+              <figure class="figure">
+                <img src="images/uxui/therapist-search.png" alt="Guided search screen with a location field and step indicator" width="1080" height="1080" loading="lazy" />
+              </figure>
+            </div>
+
+            <div class="split identity-layout">
+              <div>
+                <div class="eyebrow">Map view</div>
+                <h3>Keep location part of the decision.</h3>
+                <p class="section-intro">
+                  The map places therapists in geographic context. After
+                  low-fidelity testing, I refined the markers and added shadows
+                  to interactive elements to give them more visual emphasis.
+                </p>
+              </div>
+              <figure class="figure">
+                <img src="images/uxui/therapist-mapview.png" alt="Map view with therapist location markers and controls for switching views" width="1080" height="1080" loading="lazy" />
+              </figure>
+            </div>
+
+            <div class="split identity-layout">
+              <div>
+                <div class="eyebrow">List view</div>
+                <h3>Bring availability into the results.</h3>
+                <p class="section-intro">
+                  Provider cards show who each therapist is, how far away they
+                  are, a brief description, and whether they’re accepting new
+                  clients. People can switch between the list and map to
+                  explore the same results.
+                </p>
+              </div>
+              <figure class="figure">
+                <img src="images/uxui/therapist-listview.png" alt="List view with provider cards showing distance and availability" width="1080" height="1080" loading="lazy" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testing-and-refinement">
+        <div class="wrap">
+          <div class="eyebrow">04 / Testing and refinement</div>
+          <h2>Small moments of hesitation shaped the next iteration.</h2>
+          <p class="section-intro">
+            All participants completed the assigned tasks in the low-fidelity
+            study, but three interactions caused difficulty. Two observations
+            informed changes to the high-fidelity prototype. The third pointed
+            to a refinement I’d make in a future iteration.
+          </p>
+
+          <h3>Low-fidelity observations and original high-fidelity design responses</h3>
+          <div class="columns">
+            <div class="card">
+              <h3>What I observed</h3>
+              <ol>
+                <li>One participant struggled to identify their location marker.</li>
+                <li>Another participant struggled to switch from map to list view.</li>
+                <li>Another participant found it confusing that customization filters appeared after date selection.</li>
+              </ol>
+            </div>
+            <div class="card">
+              <h3>What I changed</h3>
+              <ol>
+                <li>I refined the map iconography and added shadows to interactive map elements.</li>
+                <li>I grouped the view controls at the top right to make both options more visible.</li>
+                <li><strong>Planned refinement.</strong> Move customization filters before date selection so users can define their preferences earlier in the search.</li>
+              </ol>
+            </div>
+          </div>
+
+          <h3 style="margin-top: 40px;">Testing the high-fidelity prototype with classmates.</h3>
+          <p class="section-intro">
+            On the final day of class, I facilitated testing of the high-fidelity
+            prototype with six classmates. I asked the questions and guided
+            the session. The overall response was positive.
+          </p>
+
+          <h3>What I would improve in the testing approach.</h3>
+          <p class="section-intro">
+            Some early tasks named the controls participants should use. In a
+            future round, I would give them a goal, such as comparing therapists
+            without a map, and observe what they discover on their own, where
+            they hesitate, and when they need help.
+          </p>
+        </div>
+      </section>
+
+      <section id="results">
+        <div class="wrap">
+          <div class="eyebrow">05 / The Results</div>
+          <h2>A complete prototype, informed by research and iteration.</h2>
+          <p class="section-intro">
+            The project brought together collaborative research, individual interaction
+            and visual design, and testing at two levels of fidelity. I delivered an
+            interactive Figma prototype and facilitated a final classroom session that
+            received a positive overall response.
+          </p>
+
+          <div class="columns">
+            <div class="card">
+              <h3>Completion is only part of the story.</h3>
+              <p class="section-intro">
+                The most useful observations came from moments of hesitation. They helped
+                me turn a broad goal—making the search easier—into concrete changes to
+                navigation and map controls.
+              </p>
+            </div>
+
+            <div class="card" style="background: var(--green-tint);">
+              <h3>Test beyond the classroom.</h3>
+              <p class="section-intro">
+                I would evaluate the completed flow with people currently seeking therapy,
+                using goal-based tasks and documenting where help is needed. Before
+                development, the concept also needs a reliable way to keep provider
+                availability current.
+              </p>
+            </div>
+          </div>
+
+          <h3 style="margin-top: 40px;">Explore the completed experience.</h3>
+          <figure class="figure" style="max-width: 1080px; margin-inline: auto;">
+            <iframe
+              width="1080"
+              height="720"
+              src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FwHbpK66EMtufXm0zgie10q%2FTherapist-Near-Me%3Fnode-id%3D24%253A44%26scaling%3Dscale-down%26page-id%3D24%253A43%26starting-point-node-id%3D24%253A44"
+              title="Interactive Therapist Near Me Figma prototype"
+              style="display: block; max-width: 100%; height: auto; aspect-ratio: 3 / 2; border: 0;"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption class="caption" style="text-align: center;">
+              <a
+                class="prototype-link"
+                href="https://www.figma.com/proto/wHbpK66EMtufXm0zgie10q/Therapist-Near-Me?node-id=24%3A44&amp;scaling=scale-down&amp;page-id=24%3A43&amp;starting-point-node-id=24%3A44"
+                target="_blank"
+                rel="noopener"
+              >Open the prototype in Figma <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <nav class="project-pagination" aria-label="Case study projects">
+        <div class="wrap project-pagination__inner">
+          <a class="project-pagination__link project-pagination__link--prev" href="calderonlawnservice.html" rel="prev">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg>
+            <span><span class="project-pagination__label">Previous project</span><strong>Calderon Lawn Service</strong></span>
+          </a>
+          <a class="project-pagination__link project-pagination__link--next" href="volpeair.html" rel="next">
+            <span><span class="project-pagination__label">Next project</span><strong>Volpe Air Landing Page</strong></span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <!-- Site footer -->
+    <footer class="portfolio-credit">
+    <p>© <a href="index.html">Otto Nájera</a> | UX/UI and Graphic Design Portfolio</p>
+  </footer>
+
+    <a class="portfolio-back-to-top" href="#top" aria-label="Back to top">
+      <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 15 12 8 19 15" />
+      </svg>
+      <span class="portfolio-back-to-top__fill" aria-hidden="true">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 15 12 8 19 15" />
+        </svg>
+      </span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/script.js?v=case-study-section-nav"></script>
+    <script>
+      const researchArtifacts = document.querySelector(".research-artifacts");
+      const researchSummary = researchArtifacts.querySelector("summary");
+      researchArtifacts.querySelector(".research-artifacts__close").addEventListener("click", () => {
+        researchArtifacts.open = false;
+        researchSummary.focus();
+        researchSummary.scrollIntoView({ block: "nearest" });
+      });
+
+      const artifactViewer = document.querySelector(".artifact-viewer");
+      const artifactTitle = artifactViewer.querySelector("h3");
+      const artifactImage = artifactViewer.querySelector("img");
+
+      document.querySelectorAll(".expandable-image").forEach((link) => {
+        link.addEventListener("click", (event) => {
+          if (!artifactViewer.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+          event.preventDefault();
+          artifactTitle.textContent = link.dataset.imageTitle || link.nextElementSibling.textContent;
+          artifactImage.alt = link.querySelector("img").alt;
+          artifactImage.src = link.href;
+          artifactViewer.showModal();
+          artifactViewer.scrollTop = 0;
+        });
+      });
+    </script>
+  </body>
+</html>
